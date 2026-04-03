@@ -1,15 +1,15 @@
 # Hi 👋, I'm Chinmaya Kagolli
-### Full-Stack Developer | Java • JavaScript • React • Node.js | Building Real-World Applications
+### Full-Stack Developer | Python • JavaScript • React • Node.js | Building Real-World Applications
 
 ---
 
 ## 🚀 About Me
-- 💻 Developer building real-world applications with **Java, JavaScript & React**
+- 💻 Full-stack developer with hands-on experience in **Python, REST APIs & cloud-native technologies**
 - 🔥 Full-stack experience with **React, Node.js, Express & MongoDB**
-- ☕ Strong in **Java + MySQL** backend & OOP principles
+- ☁️ Built cloud-native pipelines on **AWS Bedrock** with RAG architecture
 - 📱 Built mobile apps with **KivyMD + Firebase Realtime Database**
 - 💬 Real-time features using **Socket.io** — messaging, online status & typing indicators
-- 🎓 MCA Student at **RV College of Engineering, Bengaluru**
+- 🎓 MCA Student at **RV College of Engineering, Bengaluru** — CGPA: 8.13
 - 🎯 Open to **Software Engineer Intern & Full-Stack Developer** roles
 
 ---
@@ -18,9 +18,8 @@
 
 **👨‍💻 Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **⚛️ Frontend**
 
@@ -38,17 +37,29 @@
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-**☁️ Tools & DevOps**
+**☁️ Cloud & DevOps**
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
 ## 🏗 Featured Projects
+
+### 🤖 RAG Chatbot — AWS Bedrock
+🔗 [GitHub](https://github.com/ChinmayaK11/RAG-Chatbot)
+
+> Serverless cloud-native chatbot with semantic search
+
+- Built using **AWS Bedrock** with **Amazon S3** as document storage
+- Configured **Bedrock Knowledge Base** to index documents into vector embeddings for semantic search
+- Integrated a foundation model to generate context-aware answers from retrieved chunks
+- Fully **serverless & cloud-native** pipeline
+
+---
 
 ### 🔗 LinkUp — Social Media Platform
 🔗 [GitHub](https://github.com/ChinmayaK11/LinkUp)
@@ -57,7 +68,7 @@
 
 - Built with **React + Node.js + Express + MongoDB**
 - Real-time chat, online status & typing indicators via **Socket.io**
-- Posts, Stories & Loops features
+- Posts, Stories & short video features
 - **JWT authentication** + Cloudinary image uploads
 - State management with **Redux Toolkit**
 
@@ -69,7 +80,7 @@
 > Mobile app to manage student records with real-time Firebase sync
 
 - Built with **KivyMD (Python) + Firebase Realtime Database**
-- Attendance tracking with daily records & **low attendance warnings**
+- Attendance tracking with daily records & low attendance warnings
 - Grade system (A+→F), Pass/Fail, top scorer & class average
 - Search, sort, delete with confirmation dialog & CSV export
 - Dark mode support
@@ -82,22 +93,31 @@
 > Console-based issue tracker built with Java & MySQL
 
 - Built with **Java + MySQL + JDBC**
-- Full CRUD — Add, View, Search, Update & Delete issues
-- Search by priority (Low / Medium / High)
-- Input validation, timestamps & total issue count
+- Full CRUD — Add, View, Edit, Search, Update & Delete issues
+- Search by priority and status, bulk close by priority
+- Summary report with issue counts grouped by priority & status
+- Input validation, enum-based type safety & timestamps
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChinmayaK11&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChinmayaK11&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ChinmayaK11&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChinmayaK11&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ChinmayaK11&theme=tokyonight&hide_border=true" width="60%" />
+  <img src="https://streak-stats.demolab.com?user=ChinmayaK11&theme=tokyonight&hide_border=true&cache_seconds=1800" width="60%" />
 </p>
+
+---
+
+## 🏅 Certifications
+
+- 📜 Infosys Springboard — Java for Beginners
+- 📜 NPTEL — Research Methodology
+- 📜 IEEE — Technical English for Professionals
 
 ---
 
